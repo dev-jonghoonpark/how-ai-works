@@ -32,6 +32,11 @@ AI가 실제로 어떻게 동작하는지 — 브라우저에서 직접 실험�
 - **[How Variational Inference Works](https://github.com/dev-jonghoonpark/how-variational-inference-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-variational-inference-works/)
   - 변분 추론 (Blei 외, 2017) — **log p(x) = ELBO + KL: 계산할 수 없는 적분을 ELBO 최대화로 바꾼다**. KL의 비대칭성, 평균장 CAVI, 재매개변수화 기울기, 블랙박스 VI
 
+## PyTorch로 직접 만들기
+
+- **[Introduction to PyTorch Step by Step](https://github.com/dev-jonghoonpark/introduction-to-pytorch)** · [🔗 단계별 해설](https://dev-jonghoonpark.github.io/introduction-to-pytorch/)
+  - 「딥러닝을 위한 파이토치 입문」 예제를 현재 PyTorch로 다시 쓴 코드 — **빈 파일에서 한 조각씩 더해 완성본에 도달한다**. CNN(ResNet)·RNN·GAN·MAML·PINN 등 7개 시리즈, 단계마다 diff와 실행 결과
+
 ## AlexNet
 
 - **[How AlexNet Works](https://github.com/dev-jonghoonpark/how-alexnet-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-alexnet-works/)
