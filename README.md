@@ -134,6 +134,8 @@ AI가 실제로 어떻게 동작하는지 — 브라우저에서 직접 실험�
 
 ## 이미지 생성
 
+- **[How GAN Works](https://github.com/dev-jonghoonpark/how-gan-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-gan-works/)
+  - Generative Adversarial Nets (Goodfellow et al., NIPS 2014) — **손실 함수를 신경망에게 맡긴다: 판별자가 최적이면 두 신경망의 게임은 JS 발산 최소화**. 최적 판별자 계산기, 브라우저 GAN 학습, Dirac-GAN
 - **[How DDPM Works](https://github.com/dev-jonghoonpark/how-ddpm-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-ddpm-works/)
   - Denoising Diffusion Probabilistic Models (Ho et al., NeurIPS 2020) — **노이즈를 더하는 과정을 거꾸로 배운다: 생성을 "섞인 노이즈 맞히기" 회귀 T개로 쪼갠다**. 스케줄 계산기, 1차원 역방향 실행기, 브라우저 학습
 - **[How Text-to-Image Works](https://github.com/dev-jonghoonpark/how-text-to-image-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-text-to-image-works/)
