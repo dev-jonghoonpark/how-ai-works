@@ -50,6 +50,11 @@ AI가 실제로 어떻게 동작하는지 — 브라우저에서 직접 실험�
 - **[How Dilated Convolution Works](https://github.com/dev-jonghoonpark/how-dilated-conv-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-dilated-conv-works/)
   - Dilated Convolution은 어떻게 풀링 없이 시야를 넓히는가 (Yu & Koltun, ICLR 2016) — 수용 영역의 지수적 확장(Figure 1 재현), 컨텍스트 모듈, 항등 초기화, gridding effect
 
+## U-Net
+
+- **[How U-Net Works](https://github.com/dev-jonghoonpark/how-unet-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-unet-works/)
+  - U-Net (Ronneberger et al., MICCAI 2015) — **깊은 층의 “무엇”과 얕은 층의 “어디”를 채널로 이어 붙여 픽셀마다 답한다**. 크기 추적기, 스킵·풀링 유무 비교 학습, 가중치 지도
+
 ## N-gram
 
 - **[How N-gram Works](https://github.com/dev-jonghoonpark/how-n-gram-work)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-n-gram-work/)
