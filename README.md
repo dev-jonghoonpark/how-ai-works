@@ -210,7 +210,14 @@ AI가 실제로 어떻게 동작하는지 — 브라우저에서 직접 실험�
 ## PyTorch로 직접 만들기
 
 - **[Introduction to PyTorch Step by Step](https://github.com/dev-jonghoonpark/introduction-to-pytorch)** · [🔗 단계별 해설](https://dev-jonghoonpark.github.io/introduction-to-pytorch/)
-  - 「딥러닝을 위한 파이토치 입문」 예제를 현재 PyTorch로 다시 쓴 코드 — **빈 파일에서 한 조각씩 더해 완성본에 도달한다**. CNN(ResNet)·RNN·GAN·MAML·PINN 등 7개 시리즈, 단계마다 diff와 실행 결과
+  - 「딥러닝을 위한 파이토치 입문」 예제를 현재 PyTorch로 다시 쓴 코드 — **빈 파일에서 한 조각씩 더해 완성본에 도달한다**. 단계마다 diff와 실행 결과
+  - [CNN](https://dev-jonghoonpark.github.io/introduction-to-pytorch/cnn/) — ResNet18로 CIFAR-10 분류
+  - [RNN](https://dev-jonghoonpark.github.io/introduction-to-pytorch/rnn/) — KOSPI 종가 예측, LSTM·GRU 비교
+  - [GAN](https://dev-jonghoonpark.github.io/introduction-to-pytorch/gan/) — Vanilla GAN으로 28×28 옷 그림 생성
+  - [깊은 K-평균](https://dev-jonghoonpark.github.io/introduction-to-pytorch/deep-kmeans/) — 라벨 없는 MNIST 군집화
+  - [의사 라벨링](https://dev-jonghoonpark.github.io/introduction-to-pytorch/pseudo-labeling/) — 정답 200장으로 MNIST 준지도 학습
+  - [MAML](https://dev-jonghoonpark.github.io/introduction-to-pytorch/maml/) — 점 5개로 새 사인 함수에 적응
+  - [은닉 유체 메카니즘](https://dev-jonghoonpark.github.io/introduction-to-pytorch/hfm/) — 농도만 보고 속도·압력을 추정하는 PINN
 
 ## LLM 레퍼런스 노트
 
