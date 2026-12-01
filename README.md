@@ -166,6 +166,8 @@ AI가 실제로 어떻게 동작하는지 — 브라우저에서 직접 실험�
   - AlphaGo (Silver et al., Nature 2016) — **분류용 CNN이 머리 하나만 바꿔 형세 판단기가 되는 과정**을 축으로. 탐색 공간 계산기, 48장 특징 평면 뷰어, 롤아웃과 REINFORCE, 정책 머리 ↔ 가치 머리 바꾸기, 기보 암기 재현 실험
 - **[How AlphaGo Zero Works](https://github.com/dev-jonghoonpark/how-alphago-zero-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-alphago-zero-works/)
   - AlphaGo Zero (Silver et al., Nature 2017) — **라벨의 출처가 사람 기보에서 자기 탐색(MCTS 방문 분포 π)으로 바뀌었다**. 17장 입력 평면 뷰어, PUCT 탐색 실험, 브라우저에서 처음부터 학습하는 미니 AlphaZero
+- **[몬테카를로 롤아웃](https://github.com/dev-jonghoonpark/how-alphago-zero-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-alphago-zero-works/rollout.html)
+  - How AlphaGo Zero Works의 보충 자료 — **롤아웃이 재는 것은 최선의 결과가 아니라 롤아웃 정책끼리 둔 결과**. 분산과 편향, 수마다 롤아웃으로 고르기, AlphaGo Zero가 뺀 이유
 
 ## 스케일링과 병렬화
 
