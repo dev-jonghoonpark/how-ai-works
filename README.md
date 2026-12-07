@@ -177,7 +177,7 @@ AI가 실제로 어떻게 동작하는지 — 브라우저에서 직접 실험�
 - **[How Gemma 4 Works](https://github.com/dev-jonghoonpark/how-gemma-4-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-gemma-4-works/)
   - Gemma 4 (Google DeepMind, 2026) — **가중치·KV 캐시·토큰당 계산 세 예산을 아끼는 부품의 조합**. KV 캐시 계산기, 키=값 37.5% 역산, 이미지 리사이즈, 추측 디코딩, QAT
 
-## 강화학습과 탐색 (AlphaGo · AlphaGo Zero)
+## 강화학습과 탐색 (AlphaGo · AlphaGo Zero · MuZero)
 
 - **[How AlphaGo Works](https://github.com/dev-jonghoonpark/how-alphago-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-alphago-works/)
   - AlphaGo (Silver et al., Nature 2016) — **분류용 CNN이 머리 하나만 바꿔 형세 판단기가 되는 과정**을 축으로. 탐색 공간 계산기, 48장 특징 평면 뷰어, 롤아웃과 REINFORCE, 정책 머리 ↔ 가치 머리 바꾸기, 기보 암기 재현 실험
@@ -187,6 +187,8 @@ AI가 실제로 어떻게 동작하는지 — 브라우저에서 직접 실험�
   - How AlphaGo Zero Works의 보충 자료 — **롤아웃이 재는 것은 최선의 결과가 아니라 롤아웃 정책끼리 둔 결과**. 분산과 편향, 수마다 롤아웃으로 고르기, AlphaGo Zero가 뺀 이유. 바탕이 되는 근사는 [How Monte Carlo Works](https://dev-jonghoonpark.github.io/how-monte-carlo-works/)
 - **[리프와 종국](https://github.com/dev-jonghoonpark/how-alphago-zero-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-alphago-zero-works/leaf.html)
   - How AlphaGo Zero Works의 보충 자료 — **리프는 게임의 끝이 아니라 탐색 트리의 가장자리**. 고정 예시로 MCTS 시뮬레이션 8번을 한 단계씩 넘겨 보기
+- **[How MuZero Works](https://github.com/dev-jonghoonpark/how-muzero-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-muzero-works/)
+  - MuZero (Schrittwieser et al., Nature 2020) — **규칙 없이, 보상·가치·정책만 맞히는 학습된 모델 위에서 탐색**. h·g·f 펼친 그림, 은닉 상태 MCTS 한 단계씩, 브라우저에서 학습하는 미니 MuZero
 
 ## 스케일링과 병렬화
 
