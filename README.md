@@ -170,6 +170,11 @@ AI가 실제로 어떻게 동작하는지 — 브라우저에서 직접 실험�
 - **[How DeepSeek-R1 Works](https://github.com/dev-jonghoonpark/how-deepseek-r1-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-deepseek-r1-works/)
   - DeepSeek-R1 (DeepSeek-AI, 2025) — **풀이를 가르치지 않고 정답만 채점했더니 생각이 길어지고 검산이 생겼다**. GRPO 이점 계산기, 브라우저 미니 GRPO 학습, aha moment, 다수결 계산기
 
+## 오픈 모델
+
+- **[How Gemma 3 Works](https://github.com/dev-jonghoonpark/how-gemma-3-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-gemma-3-works/)
+  - Gemma 3 Technical Report (Google DeepMind, 2025) — **로컬 층 5개마다 글로벌 층 1개만 둬서 128K 문맥의 KV 캐시를 줄인다**. KV 캐시 계산기, RoPE 재조정, Pan & Scan, 로짓 256개 증류
+
 ## 강화학습과 탐색 (AlphaGo · AlphaGo Zero)
 
 - **[How AlphaGo Works](https://github.com/dev-jonghoonpark/how-alphago-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-alphago-works/)
