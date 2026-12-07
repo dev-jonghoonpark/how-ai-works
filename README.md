@@ -160,6 +160,8 @@ AI가 실제로 어떻게 동작하는지 — 브라우저에서 직접 실험�
   - InstructGPT (Ouyang et al., NeurIPS 2022) — **사람의 선호 순위로 보상 모델을 만들고, 그 점수를 올리도록 PPO로 학습한다(RLHF)**. ChatGPT의 전신. 브라우저 보상 모델 학습, KL 벌점과 과최적화
 - **[How HH-RLHF Works](https://github.com/dev-jonghoonpark/how-hh-rlhf-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-hh-rlhf-works/)
   - HH-RLHF (Bai et al., Anthropic 2022) — **도움과 무해는 서로 당기지만, 큰 선호 모델은 둘을 함께 배운다**. 혼합 비율 PM 학습, 보상 ∝ √KL, train/test PM 과최적화, 인질 협상가
+- **[How Context Distillation Works](https://github.com/dev-jonghoonpark/how-context-distillation-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-context-distillation-works/)
+  - 맥락 증류 (Askell et al., 2021) — **프롬프트를 붙인 자신의 분포를, 프롬프트 없이 내도록 KL로 배운다**. 브라우저 장난감 증류, 스크래치패드 증류, Llama 2 안전 증류·GAtt
 
 ## 추론 모델
 
