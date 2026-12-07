@@ -172,13 +172,10 @@ AI가 실제로 어떻게 동작하는지 — 브라우저에서 직접 실험�
 
 ## 오픈 모델
 
-- **[How Gemma 4 Works](https://github.com/dev-jonghoonpark/how-gemma4-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-gemma4-works/)
-  - Gemma 4 (Google DeepMind, 2026) — **가중치·KV 캐시·토큰당 계산 세 예산을 아끼는 부품의 조합**. KV 캐시 계산기, 키=값 37.5% 역산, 이미지 리사이즈, 추측 디코딩, QAT
-
-## 오픈 모델
-
 - **[How Gemma 3 Works](https://github.com/dev-jonghoonpark/how-gemma-3-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-gemma-3-works/)
   - Gemma 3 Technical Report (Google DeepMind, 2025) — **로컬 층 5개마다 글로벌 층 1개만 둬서 128K 문맥의 KV 캐시를 줄인다**. KV 캐시 계산기, RoPE 재조정, Pan & Scan, 로짓 256개 증류
+- **[How Gemma 4 Works](https://github.com/dev-jonghoonpark/how-gemma-4-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-gemma-4-works/)
+  - Gemma 4 (Google DeepMind, 2026) — **가중치·KV 캐시·토큰당 계산 세 예산을 아끼는 부품의 조합**. KV 캐시 계산기, 키=값 37.5% 역산, 이미지 리사이즈, 추측 디코딩, QAT
 
 ## 강화학습과 탐색 (AlphaGo · AlphaGo Zero)
 
