@@ -150,6 +150,8 @@ AI가 실제로 어떻게 동작하는지 — 브라우저에서 직접 실험�
 
 ## 지시 따르기와 RLHF
 
+- **[How RLHF Works](https://github.com/dev-jonghoonpark/how-rlhf-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-rlhf-works/)
+  - RLHF 기초 (Christiano 외 2017 → DPO 2023) — **좋은 답의 점수는 손으로 쓸 수 없으니, 사람이 고른 비교로 보상 모델을 만들고 KL로 붙잡은 채 최대화한다**. 정책 기울기, 손으로 쓴 보상, 보상 해킹, DPO
 - **[How InstructGPT Works](https://github.com/dev-jonghoonpark/how-instructgpt-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-instructgpt-works/)
   - InstructGPT (Ouyang et al., NeurIPS 2022) — **사람의 선호 순위로 보상 모델을 만들고, 그 점수를 올리도록 PPO로 학습한다(RLHF)**. ChatGPT의 전신. 브라우저 보상 모델 학습, KL 벌점과 과최적화
 - **[How HH-RLHF Works](https://github.com/dev-jonghoonpark/how-hh-rlhf-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-hh-rlhf-works/)
