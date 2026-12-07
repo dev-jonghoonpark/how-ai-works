@@ -18,7 +18,7 @@ AI가 실제로 어떻게 동작하는지 — 브라우저에서 직접 실험�
 - **[How Normal Distribution Works](https://github.com/dev-jonghoonpark/how-normal-distribution-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-normal-distribution-works/)
   - 정규분포와 중심극한정리 — AI 학습에서 종 모양이 자꾸 나오는 이유. 골턴 보드, 표본 평균으로 보는 CLT, 가중합의 1/√d 스케일링(Xavier/He), MSE = 가우시안 가정
 - **[How Monte Carlo Works](https://github.com/dev-jonghoonpark/how-monte-carlo-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-monte-carlo-works/)
-  - 몬테카를로 근사 — **계산할 수 없는 기댓값을 뽑은 표본의 평균으로 대신한다**. 다트로 π 재기, 1/√N 법칙, 격자 vs 무작위, 중요도 표본추출, 롤아웃과의 관계
+  - 몬테카를로 근사 — **계산할 수 없는 기댓값을 뽑은 표본의 평균으로 대신한다**. 다트로 π 재기, 1/√N 법칙, 중요도 표본추출, 표본으로 KL 재기, 롤아웃과의 관계
 - **[How Gradient Descent Works](https://github.com/dev-jonghoonpark/how-gradient-descent-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-gradient-descent-works/)
   - 경사 하강법은 왜 지그재그로 움직이는가 — 학습률에 따라 갈리는 수렴·진동·발산, GD/Momentum/Adam 비교, 조건수 κ와 학습률의 딜레마, 증상별 진단 가이드
 - **[How SGD Works](https://github.com/dev-jonghoonpark/how-sgd-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-sgd-works/)
