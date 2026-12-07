@@ -17,6 +17,8 @@ AI가 실제로 어떻게 동작하는지 — 브라우저에서 직접 실험�
   - 평균과 분산에서 정규화 층까지 — 편차를 왜 제곱하는지, 정규화 층이 z-score를 쓰는 이유, BN·LN·IN·GN·LRN이 **같은 수식에 축만 다르다**는 것을 칸 클릭 축 선택기로 확인하고, LRN이 BatchNorm에 밀려 사라진 경위까지
 - **[How Normal Distribution Works](https://github.com/dev-jonghoonpark/how-normal-distribution-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-normal-distribution-works/)
   - 정규분포와 중심극한정리 — AI 학습에서 종 모양이 자꾸 나오는 이유. 골턴 보드, 표본 평균으로 보는 CLT, 가중합의 1/√d 스케일링(Xavier/He), MSE = 가우시안 가정
+- **[How Monte Carlo Works](https://github.com/dev-jonghoonpark/how-monte-carlo-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-monte-carlo-works/)
+  - 몬테카를로 근사 — **계산할 수 없는 기댓값을 뽑은 표본의 평균으로 대신한다**. 다트로 π 재기, 1/√N 법칙, 격자 vs 무작위, 중요도 표본추출, 롤아웃과의 관계
 - **[How Gradient Descent Works](https://github.com/dev-jonghoonpark/how-gradient-descent-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-gradient-descent-works/)
   - 경사 하강법은 왜 지그재그로 움직이는가 — 학습률에 따라 갈리는 수렴·진동·발산, GD/Momentum/Adam 비교, 조건수 κ와 학습률의 딜레마, 증상별 진단 가이드
 - **[How SGD Works](https://github.com/dev-jonghoonpark/how-sgd-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-sgd-works/)
@@ -171,7 +173,7 @@ AI가 실제로 어떻게 동작하는지 — 브라우저에서 직접 실험�
 - **[How AlphaGo Zero Works](https://github.com/dev-jonghoonpark/how-alphago-zero-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-alphago-zero-works/)
   - AlphaGo Zero (Silver et al., Nature 2017) — **라벨의 출처가 사람 기보에서 자기 탐색(MCTS 방문 분포 π)으로 바뀌었다**. 17장 입력 평면 뷰어, PUCT 탐색 실험, 브라우저에서 처음부터 학습하는 미니 AlphaZero
 - **[몬테카를로 롤아웃](https://github.com/dev-jonghoonpark/how-alphago-zero-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-alphago-zero-works/rollout.html)
-  - How AlphaGo Zero Works의 보충 자료 — **롤아웃이 재는 것은 최선의 결과가 아니라 롤아웃 정책끼리 둔 결과**. 분산과 편향, 수마다 롤아웃으로 고르기, AlphaGo Zero가 뺀 이유
+  - How AlphaGo Zero Works의 보충 자료 — **롤아웃이 재는 것은 최선의 결과가 아니라 롤아웃 정책끼리 둔 결과**. 분산과 편향, 수마다 롤아웃으로 고르기, AlphaGo Zero가 뺀 이유. 바탕이 되는 근사는 [How Monte Carlo Works](https://dev-jonghoonpark.github.io/how-monte-carlo-works/)
 - **[리프와 종국](https://github.com/dev-jonghoonpark/how-alphago-zero-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-alphago-zero-works/leaf.html)
   - How AlphaGo Zero Works의 보충 자료 — **리프는 게임의 끝이 아니라 탐색 트리의 가장자리**. 고정 예시로 MCTS 시뮬레이션 8번을 한 단계씩 넘겨 보기
 
