@@ -59,6 +59,11 @@ AI가 실제로 어떻게 동작하는지 — 브라우저에서 직접 실험�
 - **[How U-Net Works](https://github.com/dev-jonghoonpark/how-unet-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-unet-works/)
   - U-Net (Ronneberger et al., MICCAI 2015) — **깊은 층의 “무엇”과 얕은 층의 “어디”를 채널로 이어 붙여 픽셀마다 답한다**. 크기 추적기, 스킵·풀링 유무 비교 학습, 가중치 지도
 
+## 전이 학습
+
+- **[How Transfer Learning Works](https://github.com/dev-jonghoonpark/how-transfer-learning-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-transfer-learning-works/)
+  - 전이 학습 (Pan & Yang 2010; Yosinski 외 2014) — **아래층은 일반적, 위층은 특화: 몸통을 옮기고 머리만 새로 붙인다**. 처음부터·몸통 동결·미세 조정 비교, 부정적 전이, 파국적 망각
+
 ## N-gram
 
 - **[How N-gram Works](https://github.com/dev-jonghoonpark/how-n-gram-work)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-n-gram-work/)
