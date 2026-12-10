@@ -235,6 +235,8 @@ AI가 실제로 어떻게 동작하는지 — 브라우저에서 직접 실험�
   - 모델 압축 — 가중치 양자화와 저계수 근사 (DeMoss 외, 2024) — **압축은 파라미터 공간이 아니라 함수 공간에서 일어난다**. 양자화 손 계산, PTQ·QAT 비교, SVD 저계수 근사
 - **[How Knowledge Distillation Works](https://github.com/dev-jonghoonpark/how-knowledge-distillation-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-knowledge-distillation-works/)
   - Distilling the Knowledge in a Neural Network (Hinton, Vinyals & Dean, 2015) — **정답이 아니라 오답들의 확률에서 배운다**. 온도 T로 보는 교사 출력, 브라우저 증류 학습, 본 적 없는 숫자 3 실험
+- **[How Teacher Assistant Works](https://github.com/dev-jonghoonpark/how-teacher-assistant-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-teacher-assistant-works/)
+  - Improved Knowledge Distillation via Teacher Assistant (Mirzadeh 외, 2020) — **교사가 너무 크면 학생이 따라 하지 못하니 중간 크기 조교를 둔다**. 교사 크기 스윕, 브라우저 증류, 증류 경로 격자와 동적 계획법
 
 ## 지능의 정의와 안전
 
