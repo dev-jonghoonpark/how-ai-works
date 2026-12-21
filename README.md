@@ -195,6 +195,11 @@ AI가 실제로 어떻게 동작하는지 — 브라우저에서 직접 실험�
 - **[How MuZero Works](https://github.com/dev-jonghoonpark/how-muzero-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-muzero-works/)
   - MuZero (Schrittwieser et al., Nature 2020) — **규칙 없이, 보상·가치·정책만 맞히는 학습된 모델 위에서 탐색**. h·g·f 펼친 그림, 은닉 상태 MCTS 한 단계씩, 브라우저에서 학습하는 미니 MuZero
 
+## 로봇 학습
+
+- **[How Robot Learning Works](https://github.com/dev-jonghoonpark/how-robot-learning-works)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-robot-learning-works/)
+  - Robot Learning: A Tutorial (Capuano et al., Hugging Face 2025) — **식으로 짠 제어에서 시연을 따라 하는 VLA까지, 챕터마다 한 페이지**. 실제 SO-101 데이터, 2링크 팔 IK, HIL-SERL 비교, 확산·플로 매칭 샘플러, π₀ 어텐션 마스크
+
 ## 스케일링과 병렬화
 
 - **[How Scaling Laws Work](https://github.com/dev-jonghoonpark/how-scaling-laws-work)** · [🔗 데모](https://dev-jonghoonpark.github.io/how-scaling-laws-work/)
